@@ -1,0 +1,6 @@
+detector
+test
+cars.data
+cars.cfg
+cars_best.weights
+cars.jpg

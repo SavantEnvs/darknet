@@ -1,0 +1,10 @@
+project: savantenvs/darknet
+target: fuzz_cfg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cfg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cfg
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/fuzz_cfg/fuzz_cfg.dict
+    timeout: 10

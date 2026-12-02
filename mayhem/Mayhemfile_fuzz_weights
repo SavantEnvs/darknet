@@ -1,0 +1,10 @@
+project: savantenvs/darknet
+target: fuzz_weights
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_weights/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_weights
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/fuzz_weights/fuzz_weights.dict
+    timeout: 10

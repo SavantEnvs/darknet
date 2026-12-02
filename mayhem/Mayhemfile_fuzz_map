@@ -1,0 +1,9 @@
+project: savantenvs/darknet
+target: fuzz_map
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_map/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_map
+    libfuzzer: true
+    timeout: 10
